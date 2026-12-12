@@ -9,8 +9,9 @@
   <url><loc>https://news.bharatdn.com/terms</loc></url>
   <url><loc>https://news.bharatdn.com/disclaimer</loc></url>
   <url><loc>https://news.bharatdn.com/contact</loc></url>
-  <url><loc>https://news.bharatdn.com/category/world</loc></url>
   <url><loc>https://news.bharatdn.com/category/national</loc></url>
+  <url><loc>https://news.bharatdn.com/category/tech</loc></url>
+  <url><loc>https://news.bharatdn.com/category/world</loc></url>
   <url><loc>https://news.bharatdn.com/category/cricket</loc></url>
   <url><loc>https://news.bharatdn.com/category/education</loc></url>
   <url><loc>https://news.bharatdn.com/category/health</loc></url>
@@ -22,7 +23,6 @@
   <url><loc>https://news.bharatdn.com/category/positive</loc></url>
   <url><loc>https://news.bharatdn.com/category/sports</loc></url>
   <url><loc>https://news.bharatdn.com/category/space</loc></url>
-  <url><loc>https://news.bharatdn.com/category/tech</loc></url>
   <url><loc>https://news.bharatdn.com/category/environment</loc></url>
   <url><loc>https://news.bharatdn.com/category/ai</loc></url>
   <url><loc>https://news.bharatdn.com/category/funny</loc></url>
@@ -112,6 +112,14 @@
   <url><loc>https://news.bharatdn.com/archive/2026-09-20</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://news.bharatdn.com/archive/2026-09-19</loc><lastmod>2026-09-19</lastmod></url>
   <url><loc>https://news.bharatdn.com/archive/2026-09-12</loc><lastmod>2026-09-12</lastmod></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-12/mamata-banerjee-faces-protests-and-police-detention-in-new-a</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-12/forest-department-rules-tusker-death-an-accident</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-12/goddess-sri-padmavathi-ammavari-procession-held-at-tiruchanu</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-12/congress-mlc-candidate-sama-ram-mohan-reddy-campaigns-in-sai</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-12/history-sheeter-arrested-for-vellore-petrol-bomb-attack</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-12/teenage-engineering-releases-399-ko-amp-35</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-12/diy-guide-for-digitizing-film-negatives-via-smartphone</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-12/belgian-government-collapses-over-budget-dispute</loc></url>
   <url><loc>https://news.bharatdn.com/article/2026-12-12/pro-khalistan-supporters-disrupted-at-pm-modis-toronto-event</loc></url>
   <url><loc>https://news.bharatdn.com/article/2026-12-12/abhishek-banerjees-car-attacked-by-protesters-in-joka</loc></url>
   <url><loc>https://news.bharatdn.com/article/2026-12-12/two-more-arrested-in-kolkata-park-circus-violence-case</loc></url>
