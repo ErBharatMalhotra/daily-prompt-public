@@ -9,6 +9,10 @@
   <url><loc>https://news.bharatdn.com/terms</loc></url>
   <url><loc>https://news.bharatdn.com/disclaimer</loc></url>
   <url><loc>https://news.bharatdn.com/contact</loc></url>
+  <url><loc>https://news.bharatdn.com/category/world</loc></url>
+  <url><loc>https://news.bharatdn.com/category/cricket</loc></url>
+  <url><loc>https://news.bharatdn.com/category/finance</loc></url>
+  <url><loc>https://news.bharatdn.com/category/business</loc></url>
   <url><loc>https://news.bharatdn.com/category/national</loc></url>
   <url><loc>https://news.bharatdn.com/category/positive</loc></url>
   <url><loc>https://news.bharatdn.com/category/health</loc></url>
@@ -16,16 +20,13 @@
   <url><loc>https://news.bharatdn.com/category/environment</loc></url>
   <url><loc>https://news.bharatdn.com/category/science</loc></url>
   <url><loc>https://news.bharatdn.com/category/entertainment</loc></url>
-  <url><loc>https://news.bharatdn.com/category/finance</loc></url>
-  <url><loc>https://news.bharatdn.com/category/business</loc></url>
   <url><loc>https://news.bharatdn.com/category/space</loc></url>
   <url><loc>https://news.bharatdn.com/category/tech</loc></url>
-  <url><loc>https://news.bharatdn.com/category/world</loc></url>
-  <url><loc>https://news.bharatdn.com/category/cricket</loc></url>
   <url><loc>https://news.bharatdn.com/category/sports</loc></url>
   <url><loc>https://news.bharatdn.com/category/defence</loc></url>
   <url><loc>https://news.bharatdn.com/category/ai</loc></url>
   <url><loc>https://news.bharatdn.com/category/funny</loc></url>
+  <url><loc>https://news.bharatdn.com/archive/2026-12-15</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://news.bharatdn.com/archive/2026-12-14</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://news.bharatdn.com/archive/2026-12-13</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://news.bharatdn.com/archive/2026-12-12</loc><lastmod>2026-12-12</lastmod></url>
@@ -114,6 +115,12 @@
   <url><loc>https://news.bharatdn.com/archive/2026-09-20</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://news.bharatdn.com/archive/2026-09-19</loc><lastmod>2026-09-19</lastmod></url>
   <url><loc>https://news.bharatdn.com/archive/2026-09-12</loc><lastmod>2026-09-12</lastmod></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-15/afghanistan-bans-women-health-workers-from-polio-vaccination</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-15/bcci-issues-15-point-advisory-following-gautam-gambhir-press</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-15/trump-media-to-merge-with-fusion-firm-tae-technologies</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-15/oil-prices-decline-amid-global-surplus-expectations</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-15/india-and-us-finalize-interim-trade-agreement</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-15/us-and-vietnam-conclude-trade-negotiations</loc></url>
   <url><loc>https://news.bharatdn.com/article/2026-12-14/rajasthan-passes-ucc-bill-joining-four-other-states-in-bjps-</loc></url>
   <url><loc>https://news.bharatdn.com/article/2026-12-14/hyderabad-class-12-student-builds-summitsathi-satellite-devi</loc></url>
   <url><loc>https://news.bharatdn.com/article/2026-12-14/government-health-expenditure-triples-to-rs-414-lakh-crore</loc></url>
