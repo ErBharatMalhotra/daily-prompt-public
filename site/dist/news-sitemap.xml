@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://news.bharatdn.com/article/2026-12-27/rumy-jafry-shares-casting-preferences-for-comedy-remakes</loc>
+    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-27T02:30:00.000Z</news:publication_date>
+    <news:title>Rumy Jafry Shares Casting Preferences for Comedy Remakes</news:title></news:news></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-27/shah-rukh-khans-king-surpasses-rs-100-crore-milestone</loc>
+    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-27T02:30:00.000Z</news:publication_date>
+    <news:title>Shah Rukh Khan’s King Surpasses Rs. 100 Crore Milestone</news:title></news:news></url>
   <url><loc>https://news.bharatdn.com/article/2026-12-26/alexa-bliss-remains-sidelined-following-wargames-facial-inju</loc>
     <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-26T02:30:00.000Z</news:publication_date>
@@ -28,20 +36,4 @@
     <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-26T02:30:00.000Z</news:publication_date>
     <news:title>Nintendo Switch 2 Pro Controller Offered at Discounted Price</news:title></news:news></url>
-  <url><loc>https://news.bharatdn.com/article/2026-12-25/jumbo-squid-spotting-near-monterey-bay-raises-el-nino-invasi</loc>
-    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-25T02:30:00.000Z</news:publication_date>
-    <news:title>Jumbo Squid Spotting Near Monterey Bay Raises El Niño Invasion Concerns</news:title></news:news></url>
-  <url><loc>https://news.bharatdn.com/article/2026-12-25/three-russian-workers-die-at-rooppur-nuclear-plant-in-bangla</loc>
-    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-25T02:30:00.000Z</news:publication_date>
-    <news:title>Three Russian Workers Die at Rooppur Nuclear Plant in Bangladesh</news:title></news:news></url>
-  <url><loc>https://news.bharatdn.com/article/2026-12-25/teen-sock-kid-concludes-decade-of-charitable-winter-drives</loc>
-    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-25T02:30:00.000Z</news:publication_date>
-    <news:title>Teen 'Sock Kid' Concludes Decade of Charitable Winter Drives</news:title></news:news></url>
-  <url><loc>https://news.bharatdn.com/article/2026-12-25/big-brown-bats-utilize-indirect-echos-for-navigation</loc>
-    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-25T02:30:00.000Z</news:publication_date>
-    <news:title>Big Brown Bats Utilize Indirect Echos for Navigation</news:title></news:news></url>
 </urlset>
