@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://news.bharatdn.com/article/2026-12-28/starz-renews-swat-exiles-for-second-season</loc>
+    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-28T02:30:00.000Z</news:publication_date>
+    <news:title>Starz Renews S.W.A.T. Exiles for Second Season</news:title></news:news></url>
   <url><loc>https://news.bharatdn.com/article/2026-12-27/microsoft-azure-outage-spotlights-risks-of-single-cloud-depe</loc>
     <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-27T02:30:00.000Z</news:publication_date>
@@ -40,32 +44,4 @@
     <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-27T02:30:00.000Z</news:publication_date>
     <news:title>Shah Rukh Khan’s King Surpasses Rs. 100 Crore Milestone</news:title></news:news></url>
-  <url><loc>https://news.bharatdn.com/article/2026-12-26/alexa-bliss-remains-sidelined-following-wargames-facial-inju</loc>
-    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-26T02:30:00.000Z</news:publication_date>
-    <news:title>Alexa Bliss Remains Sidelined Following WarGames Facial Injury</news:title></news:news></url>
-  <url><loc>https://news.bharatdn.com/article/2026-12-26/ultratech-announces-phase-v-capacity-expansion-of-30mtpa</loc>
-    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-26T02:30:00.000Z</news:publication_date>
-    <news:title>UltraTech Announces Phase V Capacity Expansion of 30mtpa</news:title></news:news></url>
-  <url><loc>https://news.bharatdn.com/article/2026-12-26/lottery-winner-neil-jones-crowned-world-blackball-champion</loc>
-    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-26T02:30:00.000Z</news:publication_date>
-    <news:title>Lottery Winner Neil Jones Crowned World Blackball Champion</news:title></news:news></url>
-  <url><loc>https://news.bharatdn.com/article/2026-12-26/indian-innovators-tackle-everyday-challenges-in-2026</loc>
-    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-26T02:30:00.000Z</news:publication_date>
-    <news:title>Indian Innovators Tackle Everyday Challenges in 2026</news:title></news:news></url>
-  <url><loc>https://news.bharatdn.com/article/2026-12-26/donald-trump-to-be-deposed-in-10-billion-bbc-defamation-suit</loc>
-    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-26T02:30:00.000Z</news:publication_date>
-    <news:title>Donald Trump to Be Deposed in $10 Billion BBC Defamation Suit</news:title></news:news></url>
-  <url><loc>https://news.bharatdn.com/article/2026-12-26/bbc-sport-to-premiere-the-baddies-adaptation-on-christmas-da</loc>
-    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-26T02:30:00.000Z</news:publication_date>
-    <news:title>BBC Sport to Premiere The Baddies Adaptation on Christmas Day</news:title></news:news></url>
-  <url><loc>https://news.bharatdn.com/article/2026-12-26/nintendo-switch-2-pro-controller-offered-at-discounted-price</loc>
-    <news:news><news:publication><news:name>The Daily Prompt</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-26T02:30:00.000Z</news:publication_date>
-    <news:title>Nintendo Switch 2 Pro Controller Offered at Discounted Price</news:title></news:news></url>
 </urlset>
