@@ -9,8 +9,9 @@
   <url><loc>https://news.bharatdn.com/terms</loc></url>
   <url><loc>https://news.bharatdn.com/disclaimer</loc></url>
   <url><loc>https://news.bharatdn.com/contact</loc></url>
-  <url><loc>https://news.bharatdn.com/category/environment</loc></url>
   <url><loc>https://news.bharatdn.com/category/entertainment</loc></url>
+  <url><loc>https://news.bharatdn.com/category/tech</loc></url>
+  <url><loc>https://news.bharatdn.com/category/environment</loc></url>
   <url><loc>https://news.bharatdn.com/category/finance</loc></url>
   <url><loc>https://news.bharatdn.com/category/national</loc></url>
   <url><loc>https://news.bharatdn.com/category/space</loc></url>
@@ -19,7 +20,6 @@
   <url><loc>https://news.bharatdn.com/category/defence</loc></url>
   <url><loc>https://news.bharatdn.com/category/business</loc></url>
   <url><loc>https://news.bharatdn.com/category/sports</loc></url>
-  <url><loc>https://news.bharatdn.com/category/tech</loc></url>
   <url><loc>https://news.bharatdn.com/category/world</loc></url>
   <url><loc>https://news.bharatdn.com/category/education</loc></url>
   <url><loc>https://news.bharatdn.com/category/cricket</loc></url>
@@ -130,6 +130,8 @@
   <url><loc>https://news.bharatdn.com/archive/2026-09-20</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://news.bharatdn.com/archive/2026-09-19</loc><lastmod>2026-09-19</lastmod></url>
   <url><loc>https://news.bharatdn.com/archive/2026-09-12</loc><lastmod>2026-09-12</lastmod></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-30/avengers-doomsday-opening-weekend-advance-reaches-rs-24378-c</loc></url>
+  <url><loc>https://news.bharatdn.com/article/2026-12-30/fbi-investigates-theft-of-google-gemini-ai-source-code</loc></url>
   <url><loc>https://news.bharatdn.com/article/2026-12-30/search-ongoing-after-coal-mine-blast-in-west-bengal-leaves-3</loc></url>
   <url><loc>https://news.bharatdn.com/article/2026-12-30/nikhil-madhok-discusses-global-reach-of-indian-content</loc></url>
   <url><loc>https://news.bharatdn.com/article/2026-12-29/irdai-introduces-four-new-car-and-bike-insurance-rules</loc></url>
